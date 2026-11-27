@@ -563,9 +563,9 @@ nav a:hover {
 
 .blue-wave {
   background-color: #000000;
-  height: 15px;
-  border-radius: 10px;
-  width: 95%;
+  height: 3px;
+  border-radius: 5px;
+  width:95%;
   margin: 20px auto;
 }
 

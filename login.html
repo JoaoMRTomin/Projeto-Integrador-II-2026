@@ -6,7 +6,6 @@
     <title>PathStudy - Autenticação</title>
     <link rel="stylesheet" href="style.css" />
     <script src="JavaScript/login.js" defer></script>
-    <script src="https://accounts.google.com/gsi/client" async defer></script>
   </head>
   <body>
     <header class="top-bar-login">
@@ -19,27 +18,8 @@
         <form class="login-form" id="form-login">
           <h2>Iniciar sessão agora!</h2>
 
-          <!-- Google login -->
-          <div class="google-container">
-            <div
-              id="g_id_onload"
-              data-client_id="133919350665-673tm2p493hceqvak9d2hm9a1c6ljvas.apps.googleusercontent.com"
-              data-callback="manipularRespostaGoogle"
-            ></div>
-
-            <div
-              class="g_id_signin"
-              data-type="standard"
-              data-size="large"
-              data-theme="outline"
-              data-width="100%"
-            ></div>
-          </div>
-          <!-- fim do google -->
-          <div class="divider"><span>ou com e-mail</span></div>
-
           <div class="input-group">
-            <label for="email">E-mail</label>
+            <label for="login-email">E-mail</label>
             <input
               type="email"
               id="login-email"
@@ -49,7 +29,7 @@
           </div>
 
           <div class="input-group">
-            <label for="senha">Senha</label>
+            <label for="login-senha">Senha</label>
             <input
               type="password"
               id="login-senha"
@@ -74,7 +54,7 @@
           <h2>Criar conta no PathStudy</h2>
 
           <div class="input-group">
-            <label for="cadNome">Nome Completo</label>
+            <label for="cad-nome">Nome Completo</label>
             <input
               type="text"
               id="cad-nome"
@@ -84,7 +64,7 @@
           </div>
 
           <div class="input-group">
-            <label for="cadEmail">E-mail</label>
+            <label for="cad-email">E-mail</label>
             <input
               type="email"
               id="cad-email"
@@ -94,7 +74,7 @@
           </div>
 
           <div class="input-group">
-            <label for="cadSenha">Senha</label>
+            <label for="cad-senha">Senha</label>
             <input
               type="password"
               id="cad-senha"
