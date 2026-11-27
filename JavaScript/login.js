@@ -1,4 +1,4 @@
-const API_URL = 'http://127.0.0.1:5000';
+const API_URL = 'https://xjoel1623.pythonanywhere.com';
 
 document.addEventListener('DOMContentLoaded', () => {
     const formLogin = document.querySelector('#form-login');

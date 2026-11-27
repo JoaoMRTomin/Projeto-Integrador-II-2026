@@ -275,7 +275,7 @@
             let todosOsCursos = [];
 
             try {
-                const response = await fetch("http://127.0.0.1:5000/api/cursos");
+                const response = await fetch("https://xjoel1623.pythonanywhere.com/api/cursos");
                 if (response.ok) {
                     todosOsCursos = await response.json();
                     renderizarMaisProcurados(todosOsCursos);
@@ -303,7 +303,7 @@
 
                 card.addEventListener("click", async () => {
                     try {
-                        await fetch(`http://127.0.0.1:5000/api/curso/${cursoId}/clique`, { method: "POST" });
+                        await fetch(`https://xjoel1623.pythonanywhere.com/api/curso/${curso.id_curso}/clique`, { method: "POST" });
                     } catch (e) {
                         console.error("Erro clique:", e);
                     }
