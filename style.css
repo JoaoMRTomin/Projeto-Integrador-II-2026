@@ -621,3 +621,141 @@ nav a:hover {
   align-items: center;
   justify-content: center;
 }
+
+
+/* =========================================
+   PÁGINA SAIBA MAIS (Claro e Minimalista)
+   ========================================= */
+.pagina-saiba-mais {
+    margin: 0;
+    padding: 0;
+    background-color: #f9fafb;
+    color: #1f2937;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+.saiba-mais-header {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.saiba-mais-logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #111827;
+    text-decoration: none;
+}
+
+.saiba-mais-voltar {
+    font-size: 0.95rem;
+    color: #4b5563;
+    text-decoration: none;
+    padding: 6px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #ffffff;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.saiba-mais-voltar:hover {
+    background-color: #f3f4f6;
+    color: #111827;
+}
+
+.saiba-mais-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+}
+
+.saiba-mais-topo {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.saiba-mais-topo h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 8px;
+}
+
+.saiba-mais-topo p {
+    font-size: 1rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Blocos 1 e 2 lado a lado */
+.saiba-mais-bloco,
+.saiba-mais-bloco--invertido {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    margin-bottom: 40px;
+    background-color: #ffffff;
+    padding: 36px;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.saiba-mais-bloco:last-child {
+    margin-bottom: 0;
+}
+
+/* Espaço redondo para foto */
+.saiba-mais-foto {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    background-color: #e5e7eb;
+    border: 3px solid #ffffff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.saiba-mais-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Área de texto */
+.saiba-mais-texto {
+    flex: 1;
+}
+
+.saiba-mais-texto h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #111827;
+    margin: 0 0 12px;
+}
+
+.saiba-mais-texto p {
+    font-size: 1rem;
+    color: #4b5563;
+    margin: 0 0 12px;
+}
+
+.saiba-mais-texto p:last-child {
+    margin-bottom: 0;
+}
+
+/* Bloco 3: somente texto */
+.saiba-mais-bloco--somente-texto {
+    display: block;
+}
+
+
