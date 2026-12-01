@@ -11,28 +11,35 @@
         <h1 class="page-title">Coloque suas informações</h1>
         <a href="index.html" class="link-voltar">voltar</a>
 
-        <div class="form-card">
-            <!-- Sem tag form para não dar reload, apenas tags visuais -->
+        <!-- Troque SEU-EMAIL-AQUI@gmail.com pelo seu e-mail real -->
+        <form class="form-card" action="https://formsubmit.co/20251ac0080006@estudantes.ifpr.edu.br" method="POST">
+            
+            <!-- Configurações do e-mail e redirecionamento -->
+            <input type="hidden" name="_subject" value="Nova recomendação para o PathStudy!">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <!-- Coloque a URL completa da sua página obrigado.html no Vercel -->
+            <input type="hidden" name="_next" value="https://iguineduck.vercel.app/obrigado.html">
+
             <div class="form-group">
                 <label for="nome">Nome</label>
-                <input type="text" id="nome" placeholder="insira texto...">
+                <input type="text" id="nome" name="Nome" placeholder="insira texto..." required>
             </div>
             <div class="form-group">
                 <label for="sobrenome">Sobrenome</label>
-                <input type="text" id="sobrenome" placeholder="insira texto...">
+                <input type="text" id="sobrenome" name="Sobrenome" placeholder="insira texto..." required>
             </div>
             <div class="form-group">
                 <label for="email">Email</label>
-                <input type="email" id="email" placeholder="Value">
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
             </div>
             <div class="form-group">
                 <label for="mensagem">Mensagem</label>
-                <textarea id="mensagem" placeholder="insira texto..."></textarea>
+                <textarea id="mensagem" name="Recomendação" placeholder="Escreva sua recomendação para o site..." required></textarea>
             </div>
             
-            <!-- Botão falso de envio que redireciona -->
-            <a href="obrigado.html" class="btn-dark">Enviar</a>
-        </div>
+            <button type="submit" class="btn-dark">Enviar</button>
+        </form>
     </main>
 </body>
 </html>
